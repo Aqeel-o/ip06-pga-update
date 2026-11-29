@@ -1,11 +1,18 @@
 {
- "updated": "2026-11-28 14:19 UTC",
+ "updated": "2026-11-29 14:22 UTC",
  "source": "https://github.com/OpenTermsArchive/genai-eu-versions",
  "providers": 12,
  "documents": 63,
- "versions": 1367,
- "latest_change": "2026-11-25",
+ "versions": 1368,
+ "latest_change": "2026-11-29",
  "records": [
+  {
+   "provider": "Google Generative AI Services",
+   "document": "Privacy Policy",
+   "date": "2026-11-29",
+   "commit": "777e3ea",
+   "kind": "policy change"
+  },
   {
    "provider": "Google Generative AI Services",
    "document": "Privacy Policy",
