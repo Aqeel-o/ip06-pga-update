@@ -1,11 +1,67 @@
 {
- "updated": "2026-11-30 17:04 UTC",
+ "updated": "2026-12-01 23:59 UTC",
  "source": "https://github.com/OpenTermsArchive/genai-eu-versions",
  "providers": 12,
  "documents": 63,
- "versions": 1369,
- "latest_change": "2026-11-30",
+ "versions": 1377,
+ "latest_change": "2026-12-01",
  "records": [
+  {
+   "provider": "Microsoft Copilot",
+   "document": "Terms of Service",
+   "date": "2026-12-01",
+   "commit": "a8065f3",
+   "kind": "policy change"
+  },
+  {
+   "provider": "Google Generative AI Services",
+   "document": "Privacy Policy",
+   "date": "2026-12-01",
+   "commit": "3f578c3",
+   "kind": "policy change"
+  },
+  {
+   "provider": "Grok",
+   "document": "Brand Guidelines",
+   "date": "2026-11-30",
+   "commit": "e50f79b",
+   "kind": "policy change"
+  },
+  {
+   "provider": "Grok",
+   "document": "Trackers Policy",
+   "date": "2026-11-30",
+   "commit": "9a30e3b",
+   "kind": "policy change"
+  },
+  {
+   "provider": "Grok",
+   "document": "Commercial Terms",
+   "date": "2026-11-30",
+   "commit": "caf71cb",
+   "kind": "policy change"
+  },
+  {
+   "provider": "Grok",
+   "document": "Acceptable Use Policy",
+   "date": "2026-11-30",
+   "commit": "8535077",
+   "kind": "policy change"
+  },
+  {
+   "provider": "Grok",
+   "document": "Privacy Policy",
+   "date": "2026-11-30",
+   "commit": "f246da4",
+   "kind": "policy change"
+  },
+  {
+   "provider": "Grok",
+   "document": "Terms of Service",
+   "date": "2026-11-30",
+   "commit": "b3efe12",
+   "kind": "policy change"
+  },
   {
    "provider": "Google Generative AI Services",
    "document": "Privacy Policy",
