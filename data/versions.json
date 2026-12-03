@@ -1,11 +1,67 @@
 {
- "updated": "2026-12-01 23:59 UTC",
+ "updated": "2026-12-03 05:13 UTC",
  "source": "https://github.com/OpenTermsArchive/genai-eu-versions",
  "providers": 12,
  "documents": 63,
- "versions": 1377,
- "latest_change": "2026-12-01",
+ "versions": 1385,
+ "latest_change": "2026-12-02",
  "records": [
+  {
+   "provider": "Vibe",
+   "document": "Acceptable Use Policy",
+   "date": "2026-12-02",
+   "commit": "665964a",
+   "kind": "policy change"
+  },
+  {
+   "provider": "Vibe",
+   "document": "Data Processor Agreement",
+   "date": "2026-12-02",
+   "commit": "6d0786d",
+   "kind": "policy change"
+  },
+  {
+   "provider": "Vibe",
+   "document": "Commercial Terms",
+   "date": "2026-12-02",
+   "commit": "a354dc4",
+   "kind": "policy change"
+  },
+  {
+   "provider": "Vibe",
+   "document": "Trackers Policy",
+   "date": "2026-12-02",
+   "commit": "bdc62b1",
+   "kind": "policy change"
+  },
+  {
+   "provider": "Vibe",
+   "document": "Privacy Policy",
+   "date": "2026-12-02",
+   "commit": "699d362",
+   "kind": "policy change"
+  },
+  {
+   "provider": "Vibe",
+   "document": "Terms of Service",
+   "date": "2026-12-02",
+   "commit": "48d6ee4",
+   "kind": "policy change"
+  },
+  {
+   "provider": "Google Generative AI Services",
+   "document": "Acceptable Use Policy",
+   "date": "2026-12-02",
+   "commit": "e3076af",
+   "kind": "policy change"
+  },
+  {
+   "provider": "ChatGPT",
+   "document": "Acceptable Use Policy",
+   "date": "2026-12-02",
+   "commit": "7e6674d",
+   "kind": "policy change"
+  },
   {
    "provider": "Microsoft Copilot",
    "document": "Terms of Service",
