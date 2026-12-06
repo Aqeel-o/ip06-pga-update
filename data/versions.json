@@ -1,11 +1,25 @@
 {
- "updated": "2026-12-05 14:28 UTC",
+ "updated": "2026-12-06 14:30 UTC",
  "source": "https://github.com/OpenTermsArchive/genai-eu-versions",
  "providers": 13,
  "documents": 66,
- "versions": 1389,
- "latest_change": "2026-12-04",
+ "versions": 1391,
+ "latest_change": "2026-12-06",
  "records": [
+  {
+   "provider": "ChatGPT",
+   "document": "Acceptable Use Policy",
+   "date": "2026-12-06",
+   "commit": "9415858",
+   "kind": "policy change"
+  },
+  {
+   "provider": "ChatGPT",
+   "document": "Acceptable Use Policy",
+   "date": "2026-12-05",
+   "commit": "79ad231",
+   "kind": "policy change"
+  },
   {
    "provider": "Gemini",
    "document": "Acceptable Use Policy",
