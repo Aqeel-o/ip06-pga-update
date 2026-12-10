@@ -1,11 +1,25 @@
 {
- "updated": "2026-12-09 19:05 UTC",
+ "updated": "2026-12-10 20:59 UTC",
  "source": "https://github.com/OpenTermsArchive/genai-eu-versions",
  "providers": 13,
  "documents": 66,
- "versions": 1396,
- "latest_change": "2026-12-09",
+ "versions": 1398,
+ "latest_change": "2026-12-10",
  "records": [
+  {
+   "provider": "ChatGPT",
+   "document": "Trackers Policy",
+   "date": "2026-12-10",
+   "commit": "d8c71b0",
+   "kind": "policy change"
+  },
+  {
+   "provider": "ChatGPT",
+   "document": "Trackers Policy",
+   "date": "2026-12-09",
+   "commit": "ef5f8df",
+   "kind": "policy change"
+  },
   {
    "provider": "Grok",
    "document": "Trackers Policy",
