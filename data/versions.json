@@ -1,11 +1,88 @@
 {
- "updated": "2026-12-14 22:54 UTC",
+ "updated": "2026-12-16 01:20 UTC",
  "source": "https://github.com/OpenTermsArchive/genai-eu-versions",
  "providers": 13,
  "documents": 66,
- "versions": 1406,
- "latest_change": "2026-12-14",
+ "versions": 1417,
+ "latest_change": "2026-12-15",
  "records": [
+  {
+   "provider": "Perplexity",
+   "document": "Privacy Policy",
+   "date": "2026-12-15",
+   "commit": "346f520",
+   "kind": "policy change"
+  },
+  {
+   "provider": "Grok",
+   "document": "Trackers Policy",
+   "date": "2026-12-15",
+   "commit": "eaec89d",
+   "kind": "policy change"
+  },
+  {
+   "provider": "ChatGPT",
+   "document": "Commercial Terms",
+   "date": "2026-12-15",
+   "commit": "76b3e32",
+   "kind": "policy change"
+  },
+  {
+   "provider": "ChatGPT",
+   "document": "Acceptable Use Policy",
+   "date": "2026-12-15",
+   "commit": "7547ee0",
+   "kind": "policy change"
+  },
+  {
+   "provider": "ChatGPT",
+   "document": "Privacy Policy",
+   "date": "2026-12-15",
+   "commit": "f0c8cd0",
+   "kind": "policy change"
+  },
+  {
+   "provider": "Grok",
+   "document": "Trackers Policy",
+   "date": "2026-12-15",
+   "commit": "e349a4b",
+   "kind": "policy change"
+  },
+  {
+   "provider": "Perplexity",
+   "document": "Terms of Service",
+   "date": "2026-12-14",
+   "commit": "30f7f4e",
+   "kind": "policy change"
+  },
+  {
+   "provider": "Gemini",
+   "document": "Privacy Policy",
+   "date": "2026-12-14",
+   "commit": "adff6ec",
+   "kind": "policy change"
+  },
+  {
+   "provider": "ChatGPT",
+   "document": "Acceptable Use Policy",
+   "date": "2026-12-14",
+   "commit": "3d7e252",
+   "kind": "policy change"
+  },
+  {
+   "provider": "ChatGPT",
+   "document": "Privacy Policy",
+   "date": "2026-12-14",
+   "commit": "13b7c2f",
+   "kind": "policy change"
+  },
+  {
+   "provider": "ChatGPT",
+   "document": "Terms of Service",
+   "date": "2026-12-14",
+   "commit": "d899d77",
+   "kind": "policy change"
+  },
   {
    "provider": "Gemini",
    "document": "Privacy Policy",
