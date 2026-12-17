@@ -1,11 +1,53 @@
 {
- "updated": "2026-12-16 16:04 UTC",
+ "updated": "2026-12-17 11:45 UTC",
  "source": "https://github.com/OpenTermsArchive/genai-eu-versions",
  "providers": 13,
  "documents": 66,
- "versions": 1419,
- "latest_change": "2026-12-16",
+ "versions": 1425,
+ "latest_change": "2026-12-17",
  "records": [
+  {
+   "provider": "Qwen Chat",
+   "document": "Privacy Policy",
+   "date": "2026-12-17",
+   "commit": "88eb82a",
+   "kind": "policy change"
+  },
+  {
+   "provider": "Gemini",
+   "document": "Privacy Policy",
+   "date": "2026-12-17",
+   "commit": "f2537e2",
+   "kind": "policy change"
+  },
+  {
+   "provider": "Perplexity",
+   "document": "Developer Terms",
+   "date": "2026-12-16",
+   "commit": "c8d766f",
+   "kind": "policy change"
+  },
+  {
+   "provider": "ChatGPT",
+   "document": "Acceptable Use Policy",
+   "date": "2026-12-16",
+   "commit": "6a73837",
+   "kind": "policy change"
+  },
+  {
+   "provider": "ChatGPT",
+   "document": "Privacy Policy",
+   "date": "2026-12-16",
+   "commit": "ce60591",
+   "kind": "policy change"
+  },
+  {
+   "provider": "ChatGPT",
+   "document": "Terms of Service",
+   "date": "2026-12-16",
+   "commit": "fbeef6e",
+   "kind": "policy change"
+  },
   {
    "provider": "ChatGPT",
    "document": "Commercial Terms",
